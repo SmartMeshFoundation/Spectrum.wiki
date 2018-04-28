@@ -1,10 +1,11 @@
 Installing on Windows：
 
 1）Install by using binary file：
-	1）download the binary file from http://
-	2）decompress the file " spectrum.zip " and and extract it to "c:\Users\xxx"
-	3）start the cmd window
-	4）run the program
+	
+        1）download the binary file from http://
+        2）decompress the file " spectrum.zip " and and extract it to "c:\Users\xxx"
+        3）start the cmd window
+        4）run the program
 		c:\Users\xxx> geth --testnet console
 
 2）Install by using source code
