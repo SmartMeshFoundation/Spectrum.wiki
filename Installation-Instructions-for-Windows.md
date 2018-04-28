@@ -1,4 +1,5 @@
 Installing on Windows：
+
 1）Install by using binary file：
 	1）download the binary file from http://
 	2）decompress the file " spectrum.zip " and and extract it to "c:\Users\xxx"
