@@ -28,7 +28,7 @@ Installing on Ubuntu:
 		$ cd src\github.com\SmartMeshFoundation\
 		$ git clone https://github.com/SmartMeshFoundation/Spectrum.git
 	4）compile the source code
-		...\SmartMeshFoundation> cd Spectrum
-		...\SmartMeshFoundation> make all
+		$ cd Spectrum
+		$ make all
 	5）run the program
-		c:\Users\xxx> geth --testnet console
+		$ ./build/bin/geth --testnet console
