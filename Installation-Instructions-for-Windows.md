@@ -9,6 +9,7 @@ Installing on Windows：
 		c:\Users\xxx> geth --testnet console
 
 2）Install by using source code
+
 	1）First of all, you need to install a package management software for Windows named "chocolatey". Please refer to https://chocolatey.org for Installation method.
 	2）Install git, golang, mingw by using chocolatey
 		c:\Users\xxx> choco install git
