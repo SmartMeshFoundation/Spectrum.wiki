@@ -8,7 +8,7 @@ Installing on Ubuntu:
 	3）switch to the run directory
 		$ cd Spectrum
 	4）run the program
-		$ ./geth --testnet console
+		$ ./geth console
 
 1）Install by using source code
 
@@ -31,4 +31,4 @@ Installing on Ubuntu:
 		$ cd Spectrum
 		$ make all
 	5）run the program
-		$ ./build/bin/geth --testnet console
+		$ ./build/bin/geth console
