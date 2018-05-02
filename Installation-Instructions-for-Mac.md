@@ -20,4 +20,5 @@ If any error happens during the compiling and prompt message shows " lacking of 
         $ xcode-select --install
 
 5） startup
-	$ build/bin/geth console
+	
+        $ build/bin/geth console
