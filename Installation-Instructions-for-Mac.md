@@ -12,8 +12,8 @@
 
 4）Install by using source code
 
-	$ cd Spectrum
-	$ make all
+        $ cd Spectrum
+        $ make all
 
 If any error happens during the compiling and prompt message shows " lacking of the header file that is related to the Mac OS", you may try to install the xcode command-line tool before executing above commands:
 	
