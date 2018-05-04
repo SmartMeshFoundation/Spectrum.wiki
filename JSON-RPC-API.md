@@ -1,0 +1,1 @@
+It is fully compatible with [Ethereum JSON RPC](https://github.com/ethereum/wiki/wiki/JSON-RPC) interface. This document lists additional interfaces.
