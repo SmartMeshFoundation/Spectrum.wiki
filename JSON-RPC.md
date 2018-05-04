@@ -16,8 +16,21 @@ geth --rpc --rpccorsdomain "http://localhost:3000"
 
 The JSON RPC can also be started from the geth console using the admin.startRPC(addr, port) command.
 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+# Additional methods 
+- [tribe_getSigners](#tribe_getSigners)
+- [tribe_getStatus](#tribe_getStatus)
+- [tribe_getSinners](#tribe_getSinners)
+- [tribe_getHistory](#tribe_getHistory)
+- [tribe_getMiner](#tribe_getMiner)
+
+
+# API Reference
+## <a name='tribe_getSigners'>tribe_getSigners</a>  
+## <a name='tribe_getStatus'>tribe_getStatus</a>
+## <a name='tribe_getSinners'>tribe_getSinners</a>
+## <a name='tribe_getHistory'>tribe_getHistory</a>
+## <a name='tribe_getMiner'>tribe_getMiner</a>
+
+
+
+
