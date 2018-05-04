@@ -20,7 +20,6 @@ The JSON RPC can also be started from the geth console using the admin.startRPC(
 - [tribe_getSigners](#tribe_getSigners)
 - [tribe_getStatus](#tribe_getStatus)
 - [tribe_getSinners](#tribe_getSinners)
-- [tribe_getHistory](#tribe_getHistory)
 - [tribe_getMiner](#tribe_getMiner)
 
 
@@ -38,11 +37,13 @@ Get a list of signers in the specified block
 List of signers 
 
 **Example**
-<pre><code>//Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getSigners","params":["0xaecea29d1411b6a3788f0772e1df52f837a4f754fb3ef152f860e8a2aaf88219"],"id":1}'
 
-//Response
-{
+Request
+<pre><code>curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getSigners","params":["0xaecea29d1411b6a3788f0772e1df52f837a4f754fb3ef152f860e8a2aaf88219"],"id":1}'
+</code></pre>
+
+Response
+<pre><code>{
   "jsonrpc": "2.0",
   "id": 1,
   "result": [
@@ -75,11 +76,12 @@ Get consensus status in the specified block
 Consensus status
 
 **Example**
-<pre><code>//Request
-curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getStatus","params":["0xaecea29d1411b6a3788f0772e1df52f837a4f754fb3ef152f860e8a2aaf88219"],"id":1}'
+Request
+<pre><code>curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getStatus","params":["0xaecea29d1411b6a3788f0772e1df52f837a4f754fb3ef152f860e8a2aaf88219"],"id":1}'
+</code></pre>
 
-//Response
-{
+Response
+<pre><code>{
   "jsonrpc": "2.0",
   "id": 1,
   "result": {
@@ -108,11 +110,50 @@ curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getStatus","params":["0xae
 }
 </code></pre>
 
-
 ## <a name='tribe_getSinners'>tribe_getSinners</a>
-## <a name='tribe_getHistory'>tribe_getHistory</a>
+
+Get current sinner list (black list)
+
+**Returns**
+sinner list , keep 24H 
+
+**Example**
+Request
+<pre><code>curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getSinners","params":[],"id":1}'
+</code></pre>
+
+Response
+<pre><code>{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+    "0x8e97c702752cb3c1eeabd9df0c4b99c59f34cf0b",
+    "0x76a45989dd96f58d5cf3d36153068d7b347f7b55"
+  ]
+}
+</code></pre>
+
 ## <a name='tribe_getMiner'>tribe_getMiner</a>
 
+Get miner info of current node
 
+**Returns**
+Current miner info
 
+**Example**
+Request
+<pre><code>curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getMiner","params":[],"id":1}'
+</code></pre>
+
+Response
+<pre><code>{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "address": "0x50f7e76132761392373e2616efcc819e24a14f42",
+    "balance": 0,
+    "level": "None"
+  }
+}
+</code></pre>
 
