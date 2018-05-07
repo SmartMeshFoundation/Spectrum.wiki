@@ -28,7 +28,7 @@ The JSON RPC can also be started from the geth console using the admin.startRPC(
 
 ## <a name='tribe_getHistory'>tribe_getHistory</a>  
 
-Get lasted block info  
+List the last blocks info
 
 **Parameters**
 1. limit , Default 20
@@ -38,7 +38,8 @@ Get lasted block info
 <pre><code>params:[3,false]</code></pre>
 
 **Returns**
-List of lasted block info 
+List the last blocks info
+
 
 **Example**
 
