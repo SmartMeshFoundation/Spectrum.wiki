@@ -24,6 +24,57 @@ The JSON RPC can also be started from the geth console using the admin.startRPC(
 
 
 # API Reference
+
+## <a name='tribe_getSigners'>tribe_getHistory</a>  
+
+Get lasted block info  
+
+**Parameters**
+1. limit , Default 20
+2. norpc , if true respone as rpc format else as console format, Default false
+
+<pre><code>params:[3,false]</code></pre>
+
+**Returns**
+List of lasted block info 
+
+**Example**
+
+Request
+<pre><code>curl -X POST --data '{"jsonrpc":"2.0","method":"tribe_getHistory","params":[3,false],"id":1}'
+</code></pre>
+
+Response
+<pre><code>{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": [
+    {
+      "number": 39565,
+      "hash": "0x08c19ad2c444ab3875d8f4021da1b4b00ba0d253fb5f8063124fa7872eb5c423",
+      "signer": "0x3a5fbac6ca913599c5fde8c1638db58d01de8a48",
+      "difficulty": 2,
+      "timestamp": 1525675860
+    },
+    {
+      "number": 39564,
+      "hash": "0xf07e1c9d0721e979224eb23b676f974a8428b08c96e6fd6c73c73a358c2fc621",
+      "signer": "0x00ab501f3fe4b2f71651764699ec5752598e679f",
+      "difficulty": 2,
+      "timestamp": 1525675845
+    },
+    {
+      "number": 39563,
+      "hash": "0xcf374b2b815933a9097106b84652365a1cd4adbd4195bf711332002ecda7c897",
+      "signer": "0x7b06dd132c089034157f1e1aacda75787df1e0c5",
+      "difficulty": 2,
+      "timestamp": 1525675830
+    }
+  ]
+}
+</code></pre>
+
+
 ## <a name='tribe_getSigners'>tribe_getSigners</a>  
 
 Get a list of signers in the specified block
