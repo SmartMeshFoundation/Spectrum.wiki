@@ -17,6 +17,7 @@ geth --rpc --rpccorsdomain "http://localhost:3000"
 The JSON RPC can also be started from the geth console using the admin.startRPC(addr, port) command.
 
 # Additional methods 
+- [tribe_getHistory](#tribe_getHistory)
 - [tribe_getSigners](#tribe_getSigners)
 - [tribe_getStatus](#tribe_getStatus)
 - [tribe_getSinners](#tribe_getSinners)
@@ -25,13 +26,14 @@ The JSON RPC can also be started from the geth console using the admin.startRPC(
 
 # API Reference
 
-## <a name='tribe_getSigners'>tribe_getHistory</a>  
+## <a name='tribe_getHistory'>tribe_getHistory</a>  
 
 Get lasted block info  
 
 **Parameters**
 1. limit , Default 20
-2. norpc , if true respone as rpc format else as console format, Default false
+2. norpc , if true respone as rpc format else  console format, Default false
+
 
 <pre><code>params:[3,false]</code></pre>
 
