@@ -9,13 +9,13 @@
 
 
 ```
-                                            copyright:Spectrum Foundation  
+copyright:Spectrum Foundation  
 
-                                                   version：V0.0.9 
+version：V0.0.9 
 
-                                                 update：2018.07.13 
+update：2018.07.13 
 
-                      The team retains the right to iterate the description of the white paper. 
+The team retains the right to iterate the description of the white paper. 
 ```
 
 
