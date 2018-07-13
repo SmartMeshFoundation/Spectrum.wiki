@@ -6,13 +6,19 @@
 
 ### Parallel Internet Value Transfer Protocol and DAPP Platform 
 
-  copyright:Spectrum Foundation  
 
-  version：V0.0.9 
 
-  update：2018.07.13 
+```
+                                            copyright:Spectrum Foundation  
 
-  The team retains the right to iterate the description of the white paper. 
+                                                   version：V0.0.9 
+
+                                                 update：2018.07.13 
+
+                      The team retains the right to iterate the description of the white paper. 
+```
+
+
 
 
 
