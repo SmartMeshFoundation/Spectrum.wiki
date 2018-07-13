@@ -54,7 +54,7 @@ Table of Contents 
 
 [3.6 Node Transitions Between Categories](bookmark://_Toc519174180) 
 
-[4.S pectrum and Applications](bookmark://_Toc519174181) 
+[4. Spectrum and Applications](bookmark://_Toc519174181) 
 
 [4.1 Without MeshBox](bookmark://_Toc519174182) 
 
