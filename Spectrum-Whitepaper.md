@@ -6,13 +6,13 @@
 
 ### Parallel Internet Value Transfer Protocol and DAPP Platform 
 
-                                                                                             Spectrum Foundation  
+  Spectrum Foundation  
 
-                                                                                                 version：V0.0.9 
+  version：V0.0.9 
 
-                                                                                              update：2018.07.13 
+  update：2018.07.13 
 
-                                        The team retains the right to iterate the description of the white paper. 
+  The team retains the right to iterate the description of the white paper. 
 
 
 
@@ -81,7 +81,7 @@ Spectrum is a Proof-of-Capability blockchain wherein nodes which contribute res
 
 Since all SmartMesh Tokens are premined, the Signing node does not receive an new SMT tokens for Signing a new block, but do receive gas from each of the transactions be included in the block.  While many blockchains are based on the rich getting richer, Spectrum allows those without monetary wealth to still participate as a Signer since good behavior (producing a goodo block) is rewarded with a higher Capability metric. 
 
-SmartMesh Foundation currently has the SmartMesh Token (SMT) as an ERC-20 token running on the Ethereum blockchain.  In addition, SmartMesh has launched the Spectrum public blockchain using the SMT coin.  In the 3rd quarter of 2018, The SMT coin will be listed on an exchange.   
+SmartMesh Foundation currently has the SmartMesh Token (SMT) as an ERC-20 token running on the Ethereum blockchain.  In addition, SmartMesh has launched the Spectrum public blockchain using the SMT coin. At the latest in August 2018, The SMT coin will be listed on an exchange.   
 
 MeshBox Foundation has developed a family of indoor (MeshBox) and outdoor (MeshBox++) wifi routers.  When owners of a MeshBox(++) contribute network bandwidth and/or Hard Disk storage space, the associated node’s Capability metric is also increased. 
 
