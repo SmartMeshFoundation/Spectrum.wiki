@@ -6,7 +6,7 @@
 
 ### Parallel Internet Value Transfer Protocol and DAPP Platform 
 
-  Spectrum Foundation  
+  copyright:Spectrum Foundation  
 
   version：V0.0.9 
 
