@@ -9,7 +9,7 @@
 ****
 copyright: SmartMesh Foundation Pte.Ltd.
 
-version: V0.0.9 
+version: V0.9.0 
 
 update: 2018.07.13 
 
