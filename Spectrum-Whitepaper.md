@@ -5,7 +5,7 @@
 ## WHITE PAPER 
 
 ### Parallel Internet Value Transfer Protocol and DAPP Platform 
-****
+
 ****
 copyright:Spectrum Foundation 
 
@@ -15,7 +15,7 @@ update：2018.07.13 
 
 The team retains the right to iterate the description of the white paper. 
 ****
-****
+
 
 
 Table of Contents 
@@ -105,11 +105,11 @@ Smartmesh, MeshBox, and associated partners are in a unique position of being a
 
 In the following, the various properties of Spectrum are described with an analogy to Graphene material. 
 
-### 2.1.  Spectrum Properties and Parallels with Graphene Material 
+### 2.1  Spectrum Properties and Parallels with Graphene Material 
 
 Graphene is a new wonder material, made of a single atom thick layer of carbon atoms, which will revolutionize many industries to bring about an abundant, self sustainable world for all to enjoy [Graphene].  Similarly, the SmartMesh Spectrum blockchain enables a Self-Sustainable Internet of Value Infrastructure for humankind.  The following are properties and features of Spectrum, which are similar to that of Graphene material. 
 
-### 2.2.  Highly Robust in Hostile Environments 
+### 2.2  Highly Robust in Hostile Environments 
 
 Graphene is immensely tough. Graphene is 10 [Bulletproof] to 100 times [Graphene] stronger than to steel and incredibly flexible.   
 
@@ -135,7 +135,7 @@ Each MeshBox connects with up to 6 other MeshBoxes.  A Hierarchical Geometri
 
 There are multiple paths to traverse from each initiator to each target, which makes the network to be highly fault-tolerant to failures in any of the nodes, as well as interference on any of the links. 
 
-### 2.3.  Lightweight Footprint 
+### 2.3  Lightweight Footprint 
 
 Graphene is ultralight and the thinnest material possible (1 atom thick) 
 
@@ -170,7 +170,7 @@ Capability is thus defined as a weighted-sum metric of various factors including
 
 See Section 2 for more details on the Spectrum consensus algorithm. 
 
-### 2.4.  Fast Response Time 
+### 2.4  Fast Response Time 
 
 Graphene is the ultimate conductor, able to transfer electrons at much faster rate compare to silicon. It can conduct at the speed of 1000 Km/sec which is about 30 times faster compared to silicon.  
 
@@ -178,7 +178,7 @@ Analogously, Spectrum uses the Photon secondary architecture, which boosts throu
 
 Furthermore, transactions through Raiden and Photon flow very quickly through the network from initiator to target. 
 
-### 2.5.  Robust Security 
+### 2.5  Robust Security 
 
 Graphene functions as perfect barrier to certain chemicals, while letting water pass through easily.  
 
@@ -190,7 +190,7 @@ Analogously, Spectrum is highly secure, and impervious to attacks such as DDOS a
 
 *   Multi-layer security Funnel with AI/ML continuous optimization (Dcntral). 
 
-### 2.6.  Spectrum Applications 
+### 2.6  Spectrum Applications 
 
 Graphene is a fundamental material for wide variety of applications such as flexible displays (OLEDs, LCDs), RAM, energy efficient transistors, energy storage devices, textile electrodes, nanowires, thermal management, spintronics etc.  Graphene can be used in the most popular market of smartphones and wrist watches, flexible electronic newspaper, foldable televisions etc. [Graphene] 
 
@@ -231,7 +231,7 @@ To become a Volunteer node, a Normal node makes a communication connection to a 
 
 All Volunteer nodes to have chance (through a Round-Robin scheduler) to be added to the list of Signers (which place a block on the blockchain).   Each Volunteer node has a parameter TurnsLeft (initially 5) which tracks how many more opportunities that node has to be a  Signer.  Nodes in the Signer list have equal statistical chance (with a few exceptions when Signers misbehave) to be the Signer for a block.  
 
-### 3.2.  Proof of Capability and DifficultyWeight 
+### 3.2  Proof of Capability and DifficultyWeight 
 
 In order to speed up consensus finality, each block has a DifficultyWeight.  Any branch which has a higher sum of the DifficultyWeights (of all blocks in that branch) will be the one which will win out.  The first Signer which is supposed to produce the next block will be given DifficultyWeight =3 which is the highest level.  If this first Signer fails, a second node from the Signer list will submit the correct block, receiving DifficultyWeight = 2.  If this second try fails, then the third node is chosen based on a distributed Leader-Election protocol.   For instance, the hash of the previous block, XORed with each node’s public address, with a masking of some number of bits, and the node with the lowest of such a result will be the winner to take up the task, receiving DifficultyWeight = 1.   
 
@@ -313,7 +313,7 @@ Initially, only the weight for RunningOnMeshBox be non-zero.  The other facto
 
 So, initially, only the weight of WMB will be non-zero.   
 
-### 3.4.  Proof of Capability Phase 2 Implementation 
+### 3.4  Proof of Capability Phase 2 Implementation 
 
 The other resource metrics require a secure consensus algorithm to be securely calculated.  Such an algorithm is based on a simplified peer-to-peer verification algorithm using multicast.  After such an algorithm is implemented, the following weights can be non-zero: 
 
@@ -331,14 +331,14 @@ The other resource metrics require a secure consensus algorithm to be securely c
 
 *   WE for Energy 
 
-### 3.5.  Node Categorization   
+### 3.5  Node Categorization   
 
 The following gives an example of Spectrum operation. 
 
 ![image.png](https://upload-images.jianshu.io/upload_images/528413-369994ff287f6db2.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
-### 3.6.  Node Transitions Between Categories 
+### 3.6  Node Transitions Between Categories 
 
 The following describe the conditions under which nodes transition from one category to another. 
 
