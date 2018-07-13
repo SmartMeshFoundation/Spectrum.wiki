@@ -7,7 +7,7 @@
 ### Parallel Internet Value Transfer Protocol and DAPP Platform 
 
 ****
-copyright:SmartMesh Foundation 
+copyright:SmartMesh Foundation Pte.Ltd.
 
 version：V0.0.9 
 
