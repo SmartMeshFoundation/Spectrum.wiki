@@ -7,11 +7,11 @@
 ### Parallel Internet Value Transfer Protocol and DAPP Platform 
 
 ****
-copyright: SmartMesh Foundation Pte.Ltd.
+Copyright: SmartMesh Foundation Pte.Ltd.
 
-version: V0.9.0 
+Version: V0.9.1
 
-update: 2018.07.13 
+Update: 2018.07.13 
 
 The team retains the right to iterate the description of the white paper. 
 ****
@@ -79,15 +79,15 @@ Table of Contents 
 
 ## 1.  Abstract 
 
-Spectrum is a Proof-of-Capability blockchain wherein nodes which contribute resources to the system earn a higher Capability metric, which allows them to have greater chance to add a block on the blockchain.   
+Spectrum is a Proof-of-Capability blockchain wherein nodes which contribute resources to the system earn a higher Capability metric, which allows them to have a greater chance of adding blocks to the blockchain.   
 
-Since all SmartMesh Tokens are premined, the Signing node does not receive an new SMT tokens for Signing a new block, but do receive gas from each of the transactions be included in the block.  While many blockchains are based on the rich getting richer, Spectrum allows those without monetary wealth to still participate as a Signer since good behavior (producing a goodo block) is rewarded with a higher Capability metric. 
+Since all SmartMesh Tokens are pre-mined, the Signing node does not receive any new SMT tokens for Signing a new block, but does receive gas from each of the transactions be included in the block.  While many blockchains are based on the rich getting richer, Spectrum allows those without monetary wealth to still participate as a Signer since good behavior (producing a good block) is rewarded with a higher Capability metric. 
 
-SmartMesh Foundation currently has the SmartMesh Token (SMT) as an ERC-20 token running on the Ethereum blockchain.  In addition, SmartMesh has launched the Spectrum public blockchain using the SMT coin. At the latest in August 2018, The SMT coin will be listed on an exchange.   
+SmartMesh Foundation currently has the SmartMesh Token (SMT) as an ERC-20 token running on the Ethereum blockchain.  In addition, SmartMesh has launched the Spectrum public blockchain using the SMT coin. At the latest in August 2018, The SMT coin will be listed on an exchanges.   
 
 MeshBox Foundation has developed a family of indoor (MeshBox) and outdoor (MeshBox++) wifi routers.  When owners of a MeshBox(++) contribute network bandwidth and/or Hard Disk storage space, the associated node’s Capability metric is also increased. 
 
-Spectrum is supported by a strong ecosystem of Mesh Networking hardware, partnering Blockchains and Cryptocurrencies, Distributed Applications, and Cyberphysical systems, which together makeup a Self-Sustainable Internet of Value Infrastructure (SSIoVI). 
+Spectrum is supported by a strong ecosystem of Mesh Networking hardware, partnering Blockchains and Cryptocurrencies, Decentralized Applications, and Cyberphysical systems, which together makeup a Self-Sustainable Internet of Value Infrastructure (SSIoVI). 
 
 The Spectrum blockchain and secondary architectures are highly robust, yet flexible, due to the ability to operate 
 
@@ -103,15 +103,15 @@ Smartmesh, MeshBox, and associated partners are in a unique position of being a
 
 ## 2.  Spectrum Introduction 
 
-In the following, the various properties of Spectrum are described with an analogy to Graphene material. 
+In the following, the various properties of Spectrum are described using an analogy to Graphene material. 
 
 ### 2.1  Spectrum Properties and Parallels with Graphene Material 
 
-Graphene is a new wonder material, made of a single atom thick layer of carbon atoms, which will revolutionize many industries to bring about an abundant, self sustainable world for all to enjoy [Graphene].  Similarly, the SmartMesh Spectrum blockchain enables a Self-Sustainable Internet of Value Infrastructure for humankind.  The following are properties and features of Spectrum, which are similar to that of Graphene material. 
+Graphene is a new wonder material, made of a single atom thick layer of carbon atoms, which will revolutionize many industries bringing about an abundant, self sustainable world for all to enjoy [Graphene].  Similarly, the SmartMesh Spectrum blockchain enables a Self-Sustainable Internet of Value Infrastructure for humankind.  The following are properties and features of Spectrum, which are similar to that of Graphene material. 
 
 ### 2.2  Highly Robust in Hostile Environments 
 
-Graphene is immensely tough. Graphene is 10 [Bulletproof] to 100 times [Graphene] stronger than to steel and incredibly flexible.   
+Graphene is immensely tough. Graphene is 10 [Bulletproof] to 100 times [Graphene] stronger than steel and incredibly flexible.   
 
 Graphene is strong due to its structure.  Graphene sheets are composed of carbon atoms linked in hexagonal shapes with each carbon atom covalently bonded to three other carbon atoms. Each sheet of graphene is only one atom thick, and is considered a single molecule [nanotech]. 
 
@@ -141,7 +141,7 @@ Graphene is ultralight and the thinnest material possible (1 atom thick) 
 
 Spectrum is also lightweight, using a Proof of Capability (POC) selection of nodes, and can be implemented even on Smartphones and MeshBox, whereas most blockchains are heavy and waste a great deal of resources with Proof of Work.   
 
-The Spectrum Consensus algorithm is based on Proof of Capability (PoC), which is motivated by a vision for Universal Connectivity and Consensus and draws from swarm intelligence mechanisms such as exhibited in Bee Hives, Ant Colonies, and Bird flight patterns.  All of these systems are characterized by decentralized control, in which individuals work together and contribute to the collective in order to strengthen the entire system. 
+The Spectrum Consensus algorithm is based on Proof of Capability (PoC) which is motivated by a vision for Universal Connectivity and Consensus and draws from swarm intelligence mechanisms such as exhibited in Bee Hives, Ant Colonies, and Bird flight patterns.  All of these systems are characterized by decentralized control, in which individuals work together and contribute to the collective in order to strengthen the entire system. 
 
 The motivation behind POC is illustrated by the following graph [GlobalWealth] 
 
@@ -158,29 +158,29 @@ Thus, the rich get richer and the poor get poorer.  This is not fair, and is no
 
 This top-heavy wealth distribution is illustrated by a picture of Mushroom.  The top 5 richest people in world own more than the bottom 50% of people. [Grameen] 
 
-POC consensus algorithm aims for Universal Connectivity and Consensus in that a node which contributes to the system has a higher chance of being a Signer to place the next block on the blockchain.  Whereas Proof-of-Work and Proof of Stake allow the rich to become richer, thus widening the gap between rich and poor, Proof-of-Capability measures how much the owner of a node contributes to the system.  Such Capability contributions are not only monetary, but includes how many times that node does the right thing (produces correct block), as well as contributing non-monetary resources to the system. 
+POC consensus algorithm aims for Universal Connectivity and Consensus in that a node which contributes to the system has a higher chance of being a Signer to place the next block on the blockchain.  Whereas Proof-of-Work and Proof of Stake allow the rich to become richer, thus widening the gap between rich and poor, Proof-of-Capability measures how much the owner of a node contributes to the system.  Such Capability contributions are not only monetary, but include how many times that node does the right thing (produces a correct block), as well as what non-monetary resources are contributed to the system. 
 
 Capability is thus defined as a weighted-sum metric of various factors including  
 
-*   whether the node is running on  MeshBox (and therefore how much communication bandwidth, data storage, transactive energy is shared with the system),  
+*   whether the node is running on  MeshBox (and therefore how much communication bandwidth, data storage, and transactive energy is shared with the system),  
 
 *   token investment, 
 
 *   and the frequency that the node has helped the system, including how many times the node was a successful signer, or produced a bad block.   
 
-See Section 2 for more details on the Spectrum consensus algorithm. 
+See Section 3 for more details on the Spectrum consensus algorithm. 
 
 ### 2.4  Fast Response Time 
 
-Graphene is the ultimate conductor, able to transfer electrons at much faster rate compare to silicon. It can conduct at the speed of 1000 Km/sec which is about 30 times faster compared to silicon.  
+Graphene is the ultimate conductor, able to transfer electrons at a much faster rate compared to silicon. It can conduct at the speed of 1000 Km/sec which is about 30 times faster compared than silicon.  
 
-Analogously, Spectrum uses the Photon secondary architecture, which boosts throughput to hundreds of thousands of Transactions per second, through highly parallelized state-channels, which can be overlayed on top of Mesh-Networks.   
+Analogously, Spectrum uses the Photon secondary architecture, which boosts throughput to hundreds of thousands of Transactions per Second(TPS), through highly parallelized state-channels, which can be overlayed on top of Mesh-Networks.   
 
 Furthermore, transactions through Raiden and Photon flow very quickly through the network from initiator to target. 
 
 ### 2.5  Robust Security 
 
-Graphene functions as perfect barrier to certain chemicals, while letting water pass through easily.  
+Graphene functions as a perfect barrier to certain chemicals, while letting water pass through easily.  
 
 Analogously, Spectrum is highly secure, and impervious to attacks such as DDOS and double-spending.  Through SmartMesh/MeshBox innovations and UCCO partnership technologies, Spectrum will achieve: 
 
@@ -192,7 +192,7 @@ Analogously, Spectrum is highly secure, and impervious to attacks such as DDOS a
 
 ### 2.6  Spectrum Applications 
 
-Graphene is a fundamental material for wide variety of applications such as flexible displays (OLEDs, LCDs), RAM, energy efficient transistors, energy storage devices, textile electrodes, nanowires, thermal management, spintronics etc.  Graphene can be used in the most popular market of smartphones and wrist watches, flexible electronic newspaper, foldable televisions etc. [Graphene] 
+Graphene is a fundamental material for wide variety of applications such as flexible displays (OLEDs, LCDs), RAM, energy efficient transistors, energy storage devices, textile electrodes, nanowires, thermal management, spintronics etc.  Graphene can be used in the most popular markets including those of smartphones and wrist watches, flexible electronic newspapers, foldable televisions etc. [Graphene] 
 
 Similarly, Spectrum is a fundamental building block of a Synergistic Open Garden Optimized (SOGO) system.  SmartMesh/MeshBox is in unique position in offering products which span  
 
@@ -207,7 +207,7 @@ Similarly, Spectrum is a fundamental building block of a Synergistic Open Garden
 ![image.png](https://upload-images.jianshu.io/upload_images/528413-4c9c8d3ae66b0f38.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
-This places SM/MB in the unique position to optimize all such components, synergistically.  However, unlike Apple, and other closed ecosystems, which have created a walled garden, SM/MB has formed UCCO, in order to provide open standards and interfaces, an Open Garden. 
+This places SM/MB in a the unique position to optimize all such components, synergistically.  However, unlike Apple, and other closed ecosystems, which have created a walled garden, SM/MB has formed UCCO, in order to provide open standards and interfaces, an Open Garden. 
 
 ## 3.  Spectrum Consensus Algorithm 
 
@@ -229,7 +229,7 @@ Spectrum Nodes are divided into four groups.  Each group has a list data struct
 
 To become a Volunteer node, a Normal node makes a communication connection to a Signer.  Among the Normal nodes connected to each Signer, the Normal node with the highest Capability is chosen and promoted to the Volunteer list.  
 
-All Volunteer nodes to have chance (through a Round-Robin scheduler) to be added to the list of Signers (which place a block on the blockchain).   Each Volunteer node has a parameter TurnsLeft (initially 5) which tracks how many more opportunities that node has to be a  Signer.  Nodes in the Signer list have equal statistical chance (with a few exceptions when Signers misbehave) to be the Signer for a block.  
+All Volunteer nodes to have a chance (through a Round-Robin scheduler) to be added to the list of Signers (which place a block on the blockchain).   Each Volunteer node has a parameter TurnsLeft (initially 5) which tracks how many more opportunities that node has to be a  Signer.  Nodes in the Signer list have an equal statistical chance (with a few exceptions when Signers misbehave) to be a Signer for a block.  
 
 ### 3.2  Proof of Capability and DifficultyWeight 
 
@@ -237,7 +237,7 @@ In order to speed up consensus finality, each block has a DifficultyWeight.  A
 
 Capability is thus defined as a weighted-sum metric of various factors which are based on resources which the node shares with the network.   
 
-*   Whether the node is running on  MeshBox (and therefore how much communication bandwidth, data storage, transactive energy is shared with the system)  
+*   Whether the node is running on  MeshBox (and therefore how much communication bandwidth, data storage, and transactive energy is shared with the system)  
 
 *   Token investment (LockedDeposit, or Photon Payment Channel) 
 
@@ -273,9 +273,9 @@ Where 0 <= B <= 1 is used to weight the previous and current values of the resou
 
 Thus, the Capability is given by: 
 
-Capability  =  (WMB * OnMeshBox)  
+Capability  =  (WMB * OnMeshBox) * [ (WCBW x CommBW) 
 
-* [ (WCBW x CommBW) + (WS x Storage) + (WSBW x StorageBW) + (WE x Energy) ]  
++ (WS x Storage) + (WSBW x StorageBW) + (WE x Energy) ]  
 
 + (WLD0 * SMT LockedDeposit) + (WLD1 * Token 1 LD) + … + (WLDN * Token N LD)  
 
@@ -464,11 +464,11 @@ Optimization Benefits include: 
 
 The following shows how SMT, MESH, and future Transactive Energy tokens are rewarded to the owner of each MeshBox. 
 
-Various types of resources are used, with corresponding Fees (using SMT) as well as Gas (also using SMT) charged to an account, and earned by the MeshBox owner.  The account can belong to some combination of the Intiator of the transaction, an Advertiser, or the IoVI provider.  For instance, the Advertiser could pay 80% while the Initiator user can pay 20%.   
+Various types of resources are used, with corresponding Fees (using SMT) as well as Gas (also using SMT) charged to an account, and earned by the MeshBox owner.  The account can belong to some combination of the Initiator of the transaction, an Advertiser, or the IoVI provider.  For instance, the Advertiser could pay 80% while the Initiator user can pay 20%.   
 
 *   Data Packet communication incurs a Communication-Fee 
 
-*   Token Transfers incurs Payment-Fee as well as a Communication-Fee (for the control messages associated with the Token Transfer. 
+*   Token Transfers incurs Payment-Fee as well as a Communication-Fee (for the control messages associated with the Token Transfer 
 
 *   IPFS usage incurs a MESH Storage-Fee as well as a Communication-Fee for the packets being stored. 
 
@@ -476,13 +476,13 @@ Various types of resources are used, with corresponding Fees (using SMT) as well
 
 ### 4.3  Targeted Advertisment 
 
-With MeshBox, it is possible to implement targeted advertising, based on the location of the user, which can be determined by which MeshBox the user is close to, and potentially trigulation methods.  Then, merchants in that area can offer advertisements and incentives for people, based on proximity.  Proximity-based services are needed for disaster recovery and transportation (uber, didi) type services as well. 
+With MeshBox, it is possible to implement targeted advertising, based on the location of the user, which can be determined by which MeshBox the user is close to, and potentially triangulation methods.  Then, merchants in that area can offer advertisements and incentives for people, based on proximity.  Proximity-based services are needed for disaster recovery and transportation (uber, didi) type services as well. 
 
 Further, targeted advertisement can be structured based on personal information of the user, including age, sex, and purchase history (using the SmartMesh wallet).  MeshBox could gather this information, and generate helpful statistics to advertisers, while being careful about privacy. 
 
 Instead of users getting charged in tokens to use the MeshBox resources, the advertiser could pay a portion or all of the tokens.  
 
-MeshBox can collect personal information from the SmartMesh application (if such collection is enabled by the user) and anonymize such info as "class of user" statistics.  The SmartMesh app could also compile a "credit report" which must be validated through Spectrum consensus.  Such a credit-report can be enabled to be shared with the MeshBox, which aggregates such data, and provides such datt to advertiser in order for them to determine what kinds of Advertisements should be sent to each "class of user". 
+MeshBox can collect personal information from the SmartMesh application (if such collection is enabled by the user) and anonymize such info as "class of user" statistics.  The SmartMesh app could also compile a "credit report" which must be validated through Spectrum consensus.  Such a credit-report can be enabled to be shared with the MeshBox, which aggregates such to advertiser in order for them to determine what kinds of Advertisements should be sent to each "class of user". 
 
 ### 4.4  Quality-of-Service (QoS) Scheduling 
 
@@ -531,7 +531,7 @@ There are two aspects of Storage:  Space-Time buffer allocation, and memory ban
 
 ## 5.Roadmap 
 
-The roadmap of Spectrum and associated technologies are described below. 
+The roadmap of Spectrum and associated technologies is described below. 
 
 ### 5.1 Increasing TPS with Photon State-Channel Architecture 
 
@@ -548,14 +548,14 @@ While it is possible to support many types of channels, belonging to differen
 
 Instead, performance is improved when SMT channels are mostly used, due to Statistical Multiplexing.  This is achieved by combining otherwise various state-channels into a single SMT-based state-channel.  When tokens, such as ERC-20 are to be transferred, such tokens are first converted to SMT and SMT channels are used to carry the payment.  SMT is charged as the fee for routing services through the network.   
 
-In such an architecture, other tokens are converted to SMT by the Token-Exchange-Buffer block, which holds the token in a buffer and sends the equivalent amount of SMT through the SMT payment channels.  Other transfers going in the opposite direction, which needs to convert SMT to such a token, can use the tokens held in the buffer.  In order to balance tokens, the TEBs can exchange such tokens with each other through specific payment channels for such tokens. 
+In such an architecture, other tokens are converted to SMT by the Token-Exchange-Buffer block, which holds the token in a buffer and sends the equivalent amount of SMT through the SMT payment channels.  Other transfers going in the opposite direction, which need to convert SMT to such a token, can use the tokens held in the buffer.  In order to balance the tokens, the TEBs can exchange such tokens with each other through specific payment channels for such tokens. 
 
 ### 5.2 Improving Robustness 
 
 ![image.png](https://upload-images.jianshu.io/upload_images/528413-45efe190b59e7599.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
 
-The figure shows how a Private Spectrum Chain can operate separate from (and in parallel) with the Public Spectrum Chain.  At all times, even when the Islanded Spectrum is not connected with the Internet (and thus not connected with the Public Spectrum), the following are possible. 
+The figure shows how a Private Spectrum Chain can operate separately from (and in parallel) with the Public Spectrum Chain.  At all times, even when the Islanded Spectrum is not connected with the Internet (and thus not connected with the Public Spectrum), the following are possible. 
 
 *   The nodes in the Public Spectrum can access addresses associated with the Public Spectrum and the addresses in the Public portion of the Linking Contract.   
 
@@ -563,7 +563,7 @@ The figure shows how a Private Spectrum Chain can operate separate from (and in 
 
 However, when the Islanded Spectrum is connected to the Internet, and thus to  Public Spectrum, the Linking Contract can transfer transactions between the Addresses in the Islanded and Public portions of that Linking Contract. 
 
-The following shows multiple Islanded Spectrum Chains, each with their SMT token.  Island(1) uses SMT(1), Island(2) uses SMT(2), and so on.  The different tokens for each Island is needed since the value of the SMT on the Island can drift and become out of synchronization with the SMT on other other Islands, as well as the SMT coin (called SMT(0)) of the Public Spectrum.  
+The following shows multiple Islanded Spectrum Chains, each with their SMT token.  Island(1) uses SMT(1), Island(2) uses SMT(2), and so on.  The different tokens for each Island are needed since the value of the SMT on one Island can drift and become out of synchronization with the SMT on other other Islands, as well as the SMT coin (called SMT(0)) of the Public Spectrum chain.  
 
 ![image.png](https://upload-images.jianshu.io/upload_images/528413-37893f3455f746e5.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
