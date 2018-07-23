@@ -478,11 +478,13 @@ Various types of resources are used, with corresponding Fees (using SMT) as well
 
 With MeshBox, it is possible to implement targeted advertising, based on the location of the user, which can be determined by which MeshBox the user is close to, and potentially triangulation methods.  Then, merchants in that area can offer advertisements and incentives for people, based on proximity.  Proximity-based services are needed for disaster recovery and transportation (uber, didi) type services as well. 
 
-Further, targeted advertisement can be structured based on personal information of the user, including age, sex, and purchase history (using the SmartMesh wallet).  MeshBox could gather this information, and generate helpful statistics to advertisers, while being careful about privacy. 
+Further, targeted advertisement can be structured based on personal information of the user, including age, sex, and purchase history (using the SmartMesh wallet). 
 
 Instead of users getting charged in tokens to use the MeshBox resources, the advertiser could pay a portion or all of the tokens.  
 
-MeshBox can collect personal information from the SmartMesh application (if such collection is enabled by the user) and anonymize such info as "class of user" statistics.  The SmartMesh app could also compile a "credit report" which must be validated through Spectrum consensus.  Such a credit-report can be enabled to be shared with the MeshBox, which aggregates such to advertiser in order for them to determine what kinds of Advertisements should be sent to each "class of user". 
+The SmartMesh app could also compile a "credit report" which must be validated through Spectrum consensus.  Such a credit-report can be enabled to be shared with the MeshBox, which aggregates such to advertiser in order for them to determine what kinds of Advertisements should be sent to each "class of user". 
+
+There is a large amount of personal information in the spectrum main network, which is the user's own data. It is not the organization or the company that creates the data, but each of us. The value of the data should be returned to each user. At the spectrum, you can rent your data to the business, such as renting health data to pharmaceutical companies, who can analyze data and improve drugs on a large scale. Your information is determined by the private key. Only through your verification, the pharmaceutical company has the right to use the data and pay the corresponding compensation.
 
 ### 4.4  Quality-of-Service (QoS) Scheduling 
 
