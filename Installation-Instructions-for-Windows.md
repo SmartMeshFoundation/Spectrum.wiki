@@ -6,7 +6,7 @@ Installing on Windows：
         2）decompress the file " spectrum.zip " and and extract it to "c:\Users\xxx"
         3）start the cmd window
         4）run the program
-		c:\Users\xxx> smc console
+		c:\Users\xxx> geth console
 
 2）Install by using source code
 
@@ -29,4 +29,4 @@ Installing on Windows：
 		...\SmartMeshFoundation> cd Spectrum
 		...\SmartMeshFoundation> go install -v ./cmd/...
 	6）run the program：
-		c:\Users\xxx> smc console
+		c:\Users\xxx> geth console
