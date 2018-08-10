@@ -8,7 +8,7 @@ Installing on Ubuntu:
 	3）switch to the run directory
 		$ cd Spectrum
 	4）run the program
-		$ ./smc console
+		$ ./geth console
 
 1）Install by using source code
 
@@ -29,6 +29,6 @@ Installing on Ubuntu:
 		$ git clone https://github.com/SmartMeshFoundation/Spectrum.git
 	4）compile the source code
 		$ cd Spectrum
-		$ make smc
+		$ make geth
 	5）run the program
-		$ ./build/bin/smc console
+		$ ./build/bin/geth console
