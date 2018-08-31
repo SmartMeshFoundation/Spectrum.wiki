@@ -19,12 +19,12 @@ Installing on Ubuntu:
 		$ cd {GOHOME}
 		$ tar -zxvf go1.9.2.linux-amd64.tar
 		$ mkdir {GOHOME}/gopath
-		$ export GOAPTH={GOHOME}/gopath 
-		$ export GOROOT=${GOHOME}/go 
+		$ export GOPATH={GOHOME}/gopath 
+		$ export GOROOT={GOHOME}/go 
 		$ export PATH=$GOROOT/bin:$PATH
 	3）download the source on the git
-		$ cd {GOPATH}
-		$ mkdirs src\github.com\SmartMeshFoundation\
+		$ cd $GOPATH
+		$ mkdir -p src\github.com\SmartMeshFoundation\
 		$ cd src\github.com\SmartMeshFoundation\
 		$ git clone https://github.com/SmartMeshFoundation/Spectrum.git
 	4）compile the source code
