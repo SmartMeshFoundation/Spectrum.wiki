@@ -13,8 +13,8 @@ Installing on Windows：
 	1）First of all, you need to install a package management software for Windows named "chocolatey". Please refer to https://chocolatey.org for Installation method.
 	2）Install git, golang, mingw by using chocolatey
 		c:\Users\xxx> choco install git
-		c:\Users\xxx> cholo install golang 
-		c:\Users\xxx> cholo install mingw
+		c:\Users\xxx> choco install golang 
+		c:\Users\xxx> choco install mingw
 
 	3）Set environment variables {GOPATH} of golang：
 		c:\Users\xxx> mkdir {GOPATH}
