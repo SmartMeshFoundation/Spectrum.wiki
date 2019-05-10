@@ -1,5 +1,5 @@
 #  v1.0.0 共识算法
-*v1.0.0优化了[v0.0.5共识算法](https://github.com/SmartMeshFoundation/Spectrum/wiki/%5BChinese%5D-v0.5.0-Consensus)，在此基础上增加了抵押SMT参与出块的机制，同时将超级节点选拔优化成社区选举的模式，最后对选拔节点，替补出块等细节做了调整
+v1.0.0优化了[v0.0.5共识算法](https://github.com/SmartMeshFoundation/Spectrum/wiki/%5BChinese%5D-v0.5.0-Consensus)，在此基础上增加了抵押SMT参与出块的机制，同时将超级节点选拔优化成社区选举的模式，最后对选拔节点，替补出块等细节做了调整
 
 ## 网络中的节点分成三大类：	
 1. 出块节点：负责网络上的记账工作，包含两种类型
