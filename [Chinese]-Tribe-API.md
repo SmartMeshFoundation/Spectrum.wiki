@@ -49,7 +49,7 @@
 
 ### tribe_bindSign
 
-钱包和 App 可以通过局域网访问 RPC 获得签名信息，并且作为绑定合约的输入参数，完成脱离 Keystore 的绑定操作
+钱包和 App 可以通过局域网访问 RPC 获得签名信息，并且作为 “绑定/解绑” 合约的输入参数，完成脱离 Keystore 的 “绑定/解绑” 操作
 
 |Client|	Method invocation|
 |:-:|:-|
@@ -64,6 +64,22 @@
 ```
 
 ### tribe_unbind
+
+将给定的的账户 Addr 与当前节点的 minerAddress 解除绑定
+
+这个 API 不建议在远程 RPC 中使用，因为此处输入参数中的 Account 必须在当前节点的 Keystore 中, 适合在本地 RPC 中使用，例如 PC 钱包或者 Meshbox 的 Webconsole 等.
+
+|Client|	Method invocation|
+|:-:|:-|
+|Console|tribe.unbind(account,passphrase)|
+|RPC	|{"method": "tribe_unbind", "params": [account,passphrase]}|
+
+#### Example
+
+```bash
+>tribe.bind("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
+0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
+```
 
  
 
