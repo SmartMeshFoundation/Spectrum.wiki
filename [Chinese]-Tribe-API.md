@@ -4,7 +4,9 @@
 
 方法如下：
 
-` smc --wsapi tribe,[other api] --ws --rpcapi tribe,[other api] --rpc `
+```bash
+>smc --wsapi tribe,[other api] --ws --rpcapi tribe,[other api] --rpc 
+```
 
 ## Tribe APIs
 
