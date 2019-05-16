@@ -85,3 +85,23 @@
 
  
 
+### tribe_getMiner
+TODO
+
+### tribe_getSinners
+TODO
+
+### tribe_getSigners
+TODO
+
+### tribe_getStatus
+TODO
+
+### tribe_getVolunteers
+TODO
+
+### tribe_history
+TODO
+
+
+
