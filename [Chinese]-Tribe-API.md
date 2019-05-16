@@ -5,7 +5,7 @@
 方法如下：
 
 ```bash
->smc --wsapi tribe,[other api] --ws --rpcapi tribe,[other api] --rpc 
+#> smc --wsapi tribe,[other api] --ws --rpcapi tribe,[other api] --rpc 
 ```
 
 ## Tribe APIs
