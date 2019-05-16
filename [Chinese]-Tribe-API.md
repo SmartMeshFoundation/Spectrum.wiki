@@ -77,7 +77,7 @@
 #### Example
 
 ```bash
->tribe.bind("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
+>tribe.unbind("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
 0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
 ```
 
