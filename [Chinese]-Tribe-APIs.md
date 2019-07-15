@@ -83,21 +83,25 @@
 0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
 ```
 
- 
+### tribe_pocDeposit
+TODO 
+
+### tribe_pocStart
+TODO 
+
+### tribe_pocStop
+TODO 
+
+### tribe_pocWithdraw
+TODO 
 
 ### tribe_getMiner
-TODO
-
-### tribe_getSinners
 TODO
 
 ### tribe_getSigners
 TODO
 
 ### tribe_getStatus
-TODO
-
-### tribe_getVolunteers
 TODO
 
 ### tribe_history
