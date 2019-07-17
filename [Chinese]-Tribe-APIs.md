@@ -84,16 +84,65 @@
 ```
 
 ### tribe_pocDeposit
-TODO 
+
+可以通过局域网访问 RPC 完成POC抵押
+
+|Client|	Method invocation|
+|:-:|:-|
+|Console|tribe.pocDeposit(account,passphrase)|
+|RPC	|{"method": "tribe_pocDeposit", "params": [account,passphrase]}|
+
+#### Example
+
+```bash
+>tribe.pocDeposit("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
+0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
 
 ### tribe_pocStart
-TODO 
+
+可以通过局域网访问 RPC 恢复节点的挖矿功能
+
+|Client|	Method invocation|
+|:-:|:-|
+|Console|tribe.pocStart(account,passphrase)|
+|RPC	|{"method": "tribe_pocStart", "params": [account,passphrase]}|
+
+#### Example
+
+```bash
+>tribe.pocStart("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
+0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
 
 ### tribe_pocStop
-TODO 
+
+可以通过局域网访问 RPC 暂停节点的挖矿功能
+
+|Client|	Method invocation|
+|:-:|:-|
+|Console|tribe.pocStop(account,passphrase)|
+|RPC	|{"method": "tribe_pocStop", "params": [account,passphrase]}|
+
+#### Example
+
+```bash
+>tribe.pocStop("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
+0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
 
 ### tribe_pocWithdraw
-TODO 
+
+可以通过局域网访问 RPC 暂停节点的挖矿功能
+
+|Client|	Method invocation|
+|:-:|:-|
+|Console|tribe.pocWithdraw(account,passphrase)|
+|RPC	|{"method": "tribe_pocWithdraw", "params": [account,passphrase]}|
+
+#### Example
+
+```bash
+>tribe.pocWithdraw("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
+0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
+
 
 ### tribe_getMiner
 TODO
