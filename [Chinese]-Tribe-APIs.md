@@ -98,6 +98,7 @@
 >tribe.pocDeposit("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
 0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
 
+
 ### tribe_pocStart
 
 可以通过局域网访问 RPC 恢复节点的挖矿功能
@@ -112,6 +113,7 @@
 ```bash
 >tribe.pocStart("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
 0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
+
 
 ### tribe_pocStop
 
@@ -142,19 +144,5 @@
 ```bash
 >tribe.pocWithdraw("0x84904c6609D91cE087Bd7C82db26Bdc4DCd8b629","password")
 0xe7b2e4d5af0304d71219d5ec30e34342bbb1a74acedd3056643fdb4b46bf45ea
-
-
-### tribe_getMiner
-TODO
-
-### tribe_getSigners
-TODO
-
-### tribe_getStatus
-TODO
-
-### tribe_history
-TODO
-
 
 
