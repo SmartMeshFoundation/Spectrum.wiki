@@ -133,7 +133,7 @@
 
 ### tribe_pocWithdraw
 
-可以通过局域网访问 RPC 暂停节点的挖矿功能
+可以通过局域网访问 RPC 赎回抵押的token
 
 |Client|	Method invocation|
 |:-:|:-|
