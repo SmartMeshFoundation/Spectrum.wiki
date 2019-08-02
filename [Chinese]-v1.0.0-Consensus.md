@@ -1,5 +1,5 @@
 #  v1.0.0 共识算法
-v1.0.0版本共识算法优化了[v0.0.5版本](https://github.com/SmartMeshFoundation/Spectrum/wiki/%5BChinese%5D-v0.5.0-Consensus)，在此基础上增加了抵押SMT参与出块的机制，同时将常委会节点选拔优化成社区选举的模式，最后对选拔节点、替补出块等细节做了调整
+v1.0.0版本共识算法优化了[v0.0.5版本](https://github.com/SmartMeshFoundation/Spectrum/wiki/%5BChinese%5D-v0.5.0-Consensus)，在此基础上增加了抵押SMT参与出块的机制，同时将Beacon节点选拔优化成社区选举的模式，最后对选拔节点、替补出块等细节做了调整
 
 ## 网络中的节点分成三大类：	
 1. 出块节点：负责网络上的记账工作，包含两种类型
@@ -15,7 +15,7 @@ v1.0.0版本共识算法优化了[v0.0.5版本](https://github.com/SmartMeshFoun
 3. 普通节点：网络上的其它节点，只是单纯的同步区块的信息。可以通过抵押一定的SMT申请成为候选节点
 
 ## Beacon节点选拔机制：
-Beacon节点是指smt账户余额达到一定值的基金会或者交易所，这些节点被社区投票进入常委会节点列表，目前唯一确定的Beacon点是SmartMesh基金会节点，该列表最多5个节点
+Beacon节点是指smt账户余额达到一定值的基金会或者交易所，这些节点被社区投票进入信标节点列表，目前唯一确定的Beacon点是SmartMesh基金会节点，该列表最多5个节点
 
 ## Staking节点选拔机制：	
 我们每轮通过引入VRF（可验证随机数）从抵押88wSMT出块列表选择16个节点进入当前出块节点进行出块
