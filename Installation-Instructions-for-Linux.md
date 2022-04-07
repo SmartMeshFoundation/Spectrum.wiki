@@ -3,8 +3,8 @@ Installing on Ubuntu:
 1）Install by using binary file
 
 	1）download the binary file from http://
-	2）decompress the file "spectrum.tar.gz" and extract it to the current directory
-		$ tar -zxvf spectrum.tar.gz
+	2）decompress the file "smc-linux-amd64.tar.gz" and extract it to the current directory
+		$ tar -zxvf smc-linux-amd64.tar.gz
 	3）switch to the run directory
 		$ cd Spectrum
 	4）run the program
